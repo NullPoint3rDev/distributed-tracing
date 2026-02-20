@@ -1,0 +1,3 @@
+# Docker Compose: service-b is reachable by hostname "service-b"
+service-b:
+  url: http://service-b:8082

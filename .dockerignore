@@ -1,0 +1,11 @@
+.git
+.idea
+*.iml
+.gradle
+build
+api-gateway/build
+service-a/build
+service-b/build
+!gradle/wrapper/gradle-wrapper.jar
+*.md
+.DS_Store

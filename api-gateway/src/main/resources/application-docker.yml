@@ -1,0 +1,3 @@
+# Docker Compose: service-a is reachable by hostname "service-a"
+service-a:
+  url: http://service-a:8081
